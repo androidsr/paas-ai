@@ -8,4 +8,4 @@ export function Delete(arg1:string):Promise<model.HttpResult>;
 
 export function GetList():Promise<model.HttpResult>;
 
-export function Upload(arg1:string,arg2:{[key: string]: string}):Promise<any>;
+export function Upload(arg1:string,arg2:Record<string, string>):Promise<any>;

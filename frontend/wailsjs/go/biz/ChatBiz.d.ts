@@ -5,4 +5,4 @@ export function Clean():Promise<void>;
 
 export function GetImage(arg1:string):Promise<any>;
 
-export function Upload(arg1:{[key: string]: string}):Promise<any>;
+export function Upload(arg1:Record<string, string>):Promise<any>;

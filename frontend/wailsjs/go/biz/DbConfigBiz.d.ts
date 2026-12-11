@@ -28,4 +28,4 @@ export function Page(arg1:biz.DbDataSourceQuery):Promise<model.HttpResult>;
 
 export function QueryExecSql(arg1:string,arg2:string):Promise<string>;
 
-export function QuerySql(arg1:sql.DB,arg2:string):Promise<Array<{[key: string]: string}>>;
+export function QuerySql(arg1:sql.DB,arg2:string):Promise<Array<Record<string, string>>>;
